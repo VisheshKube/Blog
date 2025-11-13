@@ -174,7 +174,8 @@ Open Docker Desktop and do the following:
    - `atlassian.jira.url`: your Jira workspace URL  
    - `atlassian.jira.username`: your Atlassian email  
 6. Add your API token in the **Secrets** section  
-7. Click **Save** 
+7. Click **Save**
+   
 ![Atlassian Tools](Images/atlassian-tools.png)
 
 
@@ -185,6 +186,7 @@ The Atlassian MCP server comes with 37 useful tools, including:
 - `jira_batch_create_issues`
 
 For this demo, create a Jira project:
+
 ![Jira Create](Images/jira-new.png)
 
 
@@ -205,7 +207,8 @@ The GitHub MCP server supports both OAuth and Personal Access Tokens.
 4. Go to the **Configuration** tab  
 5. Select **OAuth**  
 6. Click the authorization link  
-7. Approve access on GitHub  
+7. Approve access on GitHub
+   
 ![Github OAuth](Images/github-ouath.png)
 
 
@@ -319,14 +322,17 @@ Claude Code will orchestrate multiple MCP servers to complete this workflow:
 - Atlassian MCP to create Jira issues in your **TODO Demo** project  
 
 Here is what the output looks like:
+
 ![Output Scan](Images/scan-todo.png)
 
 
 Next, Claude Code runs git blame to identify who created each TODO:
+
 ![Git Blames](Images/git-blame.png)
 
 
 Claude Code then categorizes issues by priority and creates Jira tickets:
+
 ![Output Jira tickets](Images/jira-issues.png)
 
 
